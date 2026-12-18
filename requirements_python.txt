@@ -1,0 +1,14 @@
+# Dipendenze Python per config_db.py ed elabora_embeddings_2.py
+# Installazione consigliata (in ambiente virtuale o Conda):
+#   pip install -r requirements.txt
+
+# Connessione a PostgreSQL e supporto vettori
+psycopg2-binary
+pgvector
+numpy
+
+# Deep Learning, traduzione neurale (MarianMT) ed embeddings
+torch
+transformers
+sentence-transformers
+sentencepiece
